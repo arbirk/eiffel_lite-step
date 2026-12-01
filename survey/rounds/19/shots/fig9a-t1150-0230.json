@@ -1,0 +1,132 @@
+{
+ "shot": "fig9a-t1150-0230",
+ "source": "fig9a-t1150-0230",
+ "cameraVersion": 1,
+ "precision": 0.8274,
+ "recall": 0.9169,
+ "f1": 0.8698,
+ "modelPx": 63437,
+ "inkPx": 62183,
+ "groups": [
+  {
+   "element": "buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 14937,
+   "support": 0.5065,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    -1913,
+    0
+   ],
+   "supportShifted": 0.7311,
+   "shiftWorldMm": [
+    -1913,
+    0,
+    0
+   ],
+   "worldMin": [
+    -14.422,
+    -14.422,
+    113.21
+   ],
+   "worldMax": [
+    14.422,
+    14.422,
+    262.348
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_corner_sw:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 15598,
+   "support": 0.5768,
+   "measuredAxes": [
+    [
+     -0.999954,
+     -0.0,
+     -0.009619
+    ]
+   ],
+   "shiftMm": [
+    -430,
+    0
+   ],
+   "supportShifted": 0.7437,
+   "shiftWorldMm": [
+    -430,
+    0,
+    0
+   ],
+   "worldMin": [
+    -9.165,
+    -9.165,
+    186.709
+   ],
+   "worldMax": [
+    -7.388,
+    -7.388,
+    205.287
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_s:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 21731,
+   "support": 0.9284,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -8.883,
+    -8.758,
+    186.561
+   ],
+   "worldMax": [
+    8.883,
+    -7.78,
+    205.439
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_mid_s:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 11171,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.999999,
+     0.0,
+     0.001401
+    ]
+   ],
+   "worldMin": [
+    -0.294,
+    -8.993,
+    186.718
+   ],
+   "worldMax": [
+    0.294,
+    -7.55,
+    205.28
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig9a-t1150-0230.webp"
+}

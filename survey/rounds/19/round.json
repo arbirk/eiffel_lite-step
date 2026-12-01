@@ -1,0 +1,2470 @@
+{
+ "n": 19,
+ "modelVersion": 14,
+ "cameraVersions": {
+  "fig2-all": 1,
+  "fig2-t0000-0460": 1,
+  "fig2-t0000-0690": 1,
+  "fig2-t0230-0460": 1,
+  "fig2-t0230-0690": 1,
+  "fig2-t0460-0460": 1,
+  "fig2-t0460-0690": 1,
+  "fig2-t0690-0460": 1,
+  "fig2-t0690-0690": 1,
+  "fig2-t0920-0460": 1,
+  "fig2-t0920-0690": 1,
+  "fig2-t1150-0460": 1,
+  "fig2-t1150-0690": 1,
+  "fig2-t1380-0230": 1,
+  "fig2-t1380-0460": 1,
+  "fig2-t1380-0690": 1,
+  "fig2-t1610-0230": 1,
+  "fig2-t1610-0460": 1,
+  "fig2-t1610-0690": 1,
+  "fig2-t1840-0230": 1,
+  "fig2-t1840-0460": 1,
+  "fig2-t1840-0690": 1,
+  "fig2-t1840-0920": 1,
+  "fig2-t2070-0230": 1,
+  "fig2-t2070-0460": 1,
+  "fig2-t2070-0690": 1,
+  "fig2-t2070-0920": 1,
+  "fig2-t2300-0000": 1,
+  "fig2-t2300-0230": 1,
+  "fig2-t2300-0460": 1,
+  "fig2-t2300-0690": 1,
+  "fig2-t2300-0920": 1,
+  "fig2-t2530-0000": 1,
+  "fig2-t2530-0230": 1,
+  "fig2-t2530-0460": 1,
+  "fig2-t2530-0690": 1,
+  "fig2-t2530-0920": 1,
+  "fig2-t2530-1150": 1,
+  "fig1-all": 1,
+  "fig1-t0000-0690": 1,
+  "fig1-t0000-0920": 1,
+  "fig1-t0230-0690": 1,
+  "fig1-t0230-0920": 1,
+  "fig1-t0460-0690": 1,
+  "fig1-t0460-0920": 1,
+  "fig1-t0690-0690": 1,
+  "fig1-t0690-0920": 1,
+  "fig1-t0920-0690": 1,
+  "fig1-t0920-0920": 1,
+  "fig1-t1150-0690": 1,
+  "fig1-t1150-0920": 1,
+  "fig1-t1380-0690": 1,
+  "fig1-t1380-0920": 1,
+  "fig1-t1610-0460": 1,
+  "fig1-t1610-0690": 1,
+  "fig1-t1610-0920": 1,
+  "fig1-t1840-0460": 1,
+  "fig1-t1840-0690": 1,
+  "fig1-t1840-0920": 1,
+  "fig1-t1840-1150": 1,
+  "fig1-t2070-0460": 1,
+  "fig1-t2070-0690": 1,
+  "fig1-t2070-0920": 1,
+  "fig1-t2070-1150": 1,
+  "fig1-t2300-0230": 1,
+  "fig1-t2300-0460": 1,
+  "fig1-t2300-0690": 1,
+  "fig1-t2300-0920": 1,
+  "fig1-t2300-1150": 1,
+  "fig1-t2530-0230": 1,
+  "fig1-t2530-0460": 1,
+  "fig1-t2530-0690": 1,
+  "fig1-t2530-0920": 1,
+  "fig1-t2530-1150": 1,
+  "fig1-t2530-1380": 1,
+  "fig1-t2760-0230": 1,
+  "fig1-t2760-0460": 1,
+  "fig1-t2760-0690": 1,
+  "fig1-t2760-0920": 1,
+  "fig1-t2760-1150": 1,
+  "fig1-t2760-1380": 1,
+  "fig7-all": 1,
+  "fig7-t0000-0920": 1,
+  "fig7-t0000-1150": 1,
+  "fig7-t0000-1380": 1,
+  "fig7-t0000-1610": 1,
+  "fig7-t0000-1840": 1,
+  "fig7-t0000-2070": 1,
+  "fig7-t0000-2300": 1,
+  "fig7-t0230-0920": 1,
+  "fig7-t0230-1150": 1,
+  "fig7-t0230-1380": 1,
+  "fig7-t0230-1610": 1,
+  "fig7-t0230-1840": 1,
+  "fig7-t0230-2070": 1,
+  "fig7-t0230-2300": 1,
+  "fig7-t0460-0690": 1,
+  "fig7-t0460-0920": 1,
+  "fig7-t0460-1150": 1,
+  "fig7-t0460-1380": 1,
+  "fig7-t0460-1610": 1,
+  "fig7-t0460-1840": 1,
+  "fig7-t0460-2070": 1,
+  "fig7-t0460-2300": 1,
+  "fig7-t0690-0690": 1,
+  "fig7-t0690-0920": 1,
+  "fig7-t0690-1150": 1,
+  "fig7-t0690-1380": 1,
+  "fig7-t0690-1610": 1,
+  "fig7-t0690-1840": 1,
+  "fig7-t0690-2070": 1,
+  "fig7-t0690-2300": 1,
+  "fig7-t0920-0690": 1,
+  "fig7-t0920-0920": 1,
+  "fig7-t0920-1150": 1,
+  "fig7-t0920-1380": 1,
+  "fig7-t0920-1610": 1,
+  "fig7-t0920-1840": 1,
+  "fig7-t0920-2070": 1,
+  "fig7-t0920-2300": 1,
+  "fig7-t1150-0460": 1,
+  "fig7-t1150-0690": 1,
+  "fig7-t1150-0920": 1,
+  "fig7-t1150-1150": 1,
+  "fig7-t1150-1380": 1,
+  "fig7-t1150-1610": 1,
+  "fig7-t1150-1840": 1,
+  "fig7-t1150-2070": 1,
+  "fig7-t1150-2300": 1,
+  "fig7-t1380-0230": 1,
+  "fig7-t1380-0460": 1,
+  "fig7-t1380-0690": 1,
+  "fig7-t1380-0920": 1,
+  "fig7-t1380-1150": 1,
+  "fig7-t1380-1380": 1,
+  "fig7-t1380-1610": 1,
+  "fig7-t1380-1840": 1,
+  "fig7-t1380-2070": 1,
+  "fig7-t1380-2300": 1,
+  "fig7-t1610-0230": 1,
+  "fig7-t1610-0460": 1,
+  "fig7-t1610-0690": 1,
+  "fig7-t1610-0920": 1,
+  "fig7-t1610-1150": 1,
+  "fig7-t1610-1380": 1,
+  "fig7-t1610-1610": 1,
+  "fig7-t1610-1840": 1,
+  "fig7-t1610-2070": 1,
+  "fig7-t1610-2300": 1,
+  "fig7-t1840-0000": 1,
+  "fig7-t1840-0230": 1,
+  "fig7-t1840-0460": 1,
+  "fig7-t1840-0690": 1,
+  "fig7-t1840-0920": 1,
+  "fig7-t1840-1150": 1,
+  "fig7-t1840-1380": 1,
+  "fig7-t1840-1610": 1,
+  "fig7-t1840-1840": 1,
+  "fig7-t1840-2070": 1,
+  "fig7-t1840-2300": 1,
+  "fig7-t2070-0000": 1,
+  "fig7-t2070-0230": 1,
+  "fig7-t2070-0460": 1,
+  "fig7-t2070-0690": 1,
+  "fig7-t2070-0920": 1,
+  "fig7-t2070-1150": 1,
+  "fig7-t2070-1380": 1,
+  "fig7-t2070-1610": 1,
+  "fig7-t2070-1840": 1,
+  "fig7-t2070-2070": 1,
+  "fig7-t2070-2300": 1,
+  "fig7-t2300-0000": 1,
+  "fig7-t2300-0230": 1,
+  "fig7-t2300-0460": 1,
+  "fig7-t2300-0690": 1,
+  "fig7-t2300-0920": 1,
+  "fig7-t2300-1150": 1,
+  "fig7-t2300-1840": 1,
+  "fig7-t2300-2070": 1,
+  "fig7-t2300-2300": 1,
+  "fig7-t2530-0000": 1,
+  "fig7-t2530-0230": 1,
+  "fig7-t2530-0460": 1,
+  "fig7-t2530-0690": 1,
+  "fig7-t2530-0920": 1,
+  "fig7-t2530-1840": 1,
+  "fig7-t2530-2070": 1,
+  "fig9a-all": 1,
+  "fig9a-t0000-0000": 1,
+  "fig9a-t0000-0230": 1,
+  "fig9a-t0000-0460": 1,
+  "fig9a-t0000-0690": 1,
+  "fig9a-t0230-0000": 1,
+  "fig9a-t0230-0230": 1,
+  "fig9a-t0230-0460": 1,
+  "fig9a-t0230-0690": 1,
+  "fig9a-t0460-0000": 1,
+  "fig9a-t0460-0230": 1,
+  "fig9a-t0460-0460": 1,
+  "fig9a-t0460-0690": 1,
+  "fig9a-t0690-0000": 1,
+  "fig9a-t0690-0230": 1,
+  "fig9a-t0690-0460": 1,
+  "fig9a-t0690-0690": 1,
+  "fig9a-t0920-0000": 1,
+  "fig9a-t0920-0230": 1,
+  "fig9a-t0920-0460": 1,
+  "fig9a-t0920-0690": 1,
+  "fig9a-t1150-0000": 1,
+  "fig9a-t1150-0230": 1,
+  "fig9a-t1150-0460": 1,
+  "fig9a-t1150-0690": 1,
+  "fig9a-t1380-0000": 1,
+  "fig9a-t1380-0230": 1,
+  "fig9a-t1380-0460": 1,
+  "fig9a-t1380-0690": 1,
+  "fig9a-t1610-0000": 1,
+  "fig9a-t1610-0230": 1,
+  "fig9a-t1610-0460": 1,
+  "fig9a-t1610-0690": 1,
+  "fig9a-t1840-0000": 1,
+  "fig9a-t1840-0230": 1,
+  "fig9a-t1840-0460": 1,
+  "fig9a-t1840-0690": 1,
+  "fig9a-t2070-0000": 1,
+  "fig9a-t2070-0230": 1,
+  "fig9a-t2070-0460": 1,
+  "fig9a-t2070-0690": 1,
+  "fig9a-t2300-0000": 1,
+  "fig9a-t2300-0230": 1,
+  "fig9a-t2300-0460": 1,
+  "fig9a-t2300-0690": 1,
+  "fig9a-t2530-0000": 1,
+  "fig9a-t2530-0230": 1,
+  "fig9a-t2530-0460": 1,
+  "fig9a-t2530-0690": 1,
+  "fig9a-t2760-0000": 1,
+  "fig9a-t2760-0230": 1,
+  "fig9a-t2760-0460": 1,
+  "fig9a-t2760-0690": 1,
+  "fig9a-t2990-0000": 1,
+  "fig9a-t2990-0230": 1,
+  "fig9a-t2990-0460": 1,
+  "fig9a-t2990-0690": 1,
+  "fig9b-all": 1,
+  "fig9b-t0000-0000": 1,
+  "fig9b-t0000-0230": 1,
+  "fig9b-t0000-0460": 1,
+  "fig9b-t0230-0000": 1,
+  "fig9b-t0230-0230": 1,
+  "fig9b-t0230-0460": 1,
+  "fig9b-t0460-0000": 1,
+  "fig9b-t0460-0230": 1,
+  "fig9b-t0460-0460": 1,
+  "fig9b-t0690-0000": 1,
+  "fig9b-t0690-0230": 1,
+  "fig9b-t0690-0460": 1,
+  "fig9b-t0690-0690": 1,
+  "fig9b-t0920-0000": 1,
+  "fig9b-t0920-0230": 1,
+  "fig9b-t0920-0460": 1,
+  "fig9b-t0920-0690": 1,
+  "fig9b-t1150-0000": 1,
+  "fig9b-t1150-0230": 1,
+  "fig9b-t1150-0460": 1,
+  "fig9b-t1150-0690": 1,
+  "fig9b-t1380-0000": 1,
+  "fig9b-t1380-0230": 1,
+  "fig9b-t1380-0460": 1,
+  "fig9b-t1380-0690": 1,
+  "fig9b-t1610-0000": 1,
+  "fig9b-t1610-0230": 1,
+  "fig9b-t1610-0460": 1,
+  "fig9b-t1610-0690": 1,
+  "fig9b-t1840-0000": 1,
+  "fig9b-t1840-0230": 1,
+  "fig9b-t1840-0460": 1,
+  "fig9b-t1840-0690": 1,
+  "fig9b-t2070-0000": 1,
+  "fig9b-t2070-0230": 1,
+  "fig9b-t2070-0460": 1,
+  "fig9b-t2070-0690": 1,
+  "fig9b-t2300-0000": 1,
+  "fig9b-t2300-0230": 1,
+  "fig9b-t2300-0460": 1,
+  "fig9b-t2300-0690": 1,
+  "fig9b-t2530-0000": 1,
+  "fig9b-t2530-0230": 1,
+  "fig9b-t2530-0460": 1,
+  "fig9b-t2530-0690": 1,
+  "fig9b-t2760-0000": 1,
+  "fig9b-t2760-0230": 1,
+  "fig9b-t2760-0460": 1,
+  "fig9b-t2760-0690": 1,
+  "fig9b-t2990-0000": 1,
+  "fig9b-t2990-0230": 1,
+  "fig9b-t2990-0460": 1,
+  "fig9b-t2990-0690": 1,
+  "fig9b-t3220-0000": 1,
+  "fig9b-t3220-0230": 1,
+  "fig9b-t3220-0460": 1,
+  "fig9b-t3220-0690": 1,
+  "fig9b-t3450-0000": 1,
+  "fig9b-t3450-0230": 1,
+  "fig9b-t3450-0460": 1,
+  "fig9b-t3450-0690": 1,
+  "m13-photo": 1
+ },
+ "at": "2026-12-01T17:26:32Z",
+ "scores": [
+  {
+   "source": "fig1-all",
+   "placement": 0.8392,
+   "coverage": 0.73,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0000-0690",
+   "placement": 0.1685,
+   "coverage": 0.8401,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0000-0920",
+   "placement": 0.1685,
+   "coverage": 0.8401,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0230-0690",
+   "placement": 0.4405,
+   "coverage": 0.8447,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0230-0920",
+   "placement": 0.4406,
+   "coverage": 0.8447,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0460-0690",
+   "placement": 0.8423,
+   "coverage": 0.833,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0460-0920",
+   "placement": 0.8423,
+   "coverage": 0.833,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0690-0690",
+   "placement": 0.823,
+   "coverage": 0.7779,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0690-0920",
+   "placement": 0.8229,
+   "coverage": 0.7778,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0920-0690",
+   "placement": 0.8392,
+   "coverage": 0.7875,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t0920-0920",
+   "placement": 0.8385,
+   "coverage": 0.788,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1150-0690",
+   "placement": 0.5678,
+   "coverage": 0.8,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1150-0920",
+   "placement": 0.6958,
+   "coverage": 0.7958,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1380-0690",
+   "placement": 0.7431,
+   "coverage": 0.7983,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1380-0920",
+   "placement": 0.7971,
+   "coverage": 0.792,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1610-0460",
+   "placement": 0.875,
+   "coverage": 0.7642,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1610-0690",
+   "placement": 0.8394,
+   "coverage": 0.8164,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1610-0920",
+   "placement": 0.8256,
+   "coverage": 0.8273,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1840-0460",
+   "placement": 0.8209,
+   "coverage": 0.6587,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1840-0690",
+   "placement": 0.7575,
+   "coverage": 0.6643,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1840-0920",
+   "placement": 0.8109,
+   "coverage": 0.6623,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t1840-1150",
+   "placement": 0.8183,
+   "coverage": 0.6517,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2070-0460",
+   "placement": 0.897,
+   "coverage": 0.6809,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2070-0690",
+   "placement": 0.9395,
+   "coverage": 0.6824,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2070-0920",
+   "placement": 0.9277,
+   "coverage": 0.6801,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2070-1150",
+   "placement": 0.8762,
+   "coverage": 0.6782,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2300-0230",
+   "placement": 0.8614,
+   "coverage": 0.7199,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2300-0460",
+   "placement": 0.9106,
+   "coverage": 0.7293,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2300-0690",
+   "placement": 0.9609,
+   "coverage": 0.7589,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2300-0920",
+   "placement": 1.0,
+   "coverage": 0.7364,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2300-1150",
+   "placement": 0.9011,
+   "coverage": 0.6918,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2530-0230",
+   "placement": 0.8562,
+   "coverage": 0.6945,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2530-0460",
+   "placement": 0.8811,
+   "coverage": 0.6914,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2530-0690",
+   "placement": 0.9474,
+   "coverage": 0.619,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2530-0920",
+   "placement": 0.8963,
+   "coverage": 0.5671,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2530-1150",
+   "placement": 0.8749,
+   "coverage": 0.6323,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2530-1380",
+   "placement": 0.3605,
+   "coverage": 0.6587,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2760-0230",
+   "placement": 0.7203,
+   "coverage": 0.6403,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2760-0460",
+   "placement": 0.7206,
+   "coverage": 0.6003,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2760-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 56,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig1-t2760-0920",
+   "placement": 0.4769,
+   "coverage": 0.2181,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2760-1150",
+   "placement": 0.8009,
+   "coverage": 0.5897,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig1-t2760-1380",
+   "placement": 0.8567,
+   "coverage": 0.6512,
+   "openFindings": 56,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-all",
+   "placement": 0.0198,
+   "coverage": 0.8707,
+   "openFindings": 47,
+   "unverified": 0.0001
+  },
+  {
+   "source": "fig2-t0000-0460",
+   "placement": 0.0616,
+   "coverage": 0.8834,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0000-0690",
+   "placement": 0.0628,
+   "coverage": 0.8825,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0230-0460",
+   "placement": 0.1273,
+   "coverage": 0.9216,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0230-0690",
+   "placement": 0.129,
+   "coverage": 0.9214,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0460-0460",
+   "placement": 0.116,
+   "coverage": 0.9177,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0460-0690",
+   "placement": 0.116,
+   "coverage": 0.9177,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0690-0460",
+   "placement": 0.125,
+   "coverage": 0.9153,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0690-0690",
+   "placement": 0.1313,
+   "coverage": 0.9145,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0920-0460",
+   "placement": 0.0869,
+   "coverage": 0.9374,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t0920-0690",
+   "placement": 0.1016,
+   "coverage": 0.9316,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1150-0460",
+   "placement": 0.0236,
+   "coverage": 0.9125,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1150-0690",
+   "placement": 0.0292,
+   "coverage": 0.9,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1380-0230",
+   "placement": 0.0,
+   "coverage": 0.9775,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1380-0460",
+   "placement": 0.0,
+   "coverage": 0.9,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1380-0690",
+   "placement": 0.0,
+   "coverage": 0.883,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1610-0230",
+   "placement": 0.1892,
+   "coverage": 0.9452,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1610-0460",
+   "placement": 0.266,
+   "coverage": 0.9362,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1610-0690",
+   "placement": 0.2832,
+   "coverage": 0.9348,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1840-0230",
+   "placement": 0.1453,
+   "coverage": 0.9561,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1840-0460",
+   "placement": 0.2523,
+   "coverage": 0.9589,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1840-0690",
+   "placement": 0.2474,
+   "coverage": 0.9643,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t1840-0920",
+   "placement": 0.3866,
+   "coverage": 0.9785,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2070-0230",
+   "placement": 0.0256,
+   "coverage": 0.9128,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2070-0460",
+   "placement": 0.0255,
+   "coverage": 0.8451,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2070-0690",
+   "placement": 0.0,
+   "coverage": 0.8465,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2070-0920",
+   "placement": 0.0,
+   "coverage": 0.9415,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2300-0000",
+   "placement": 0.0,
+   "coverage": 0.8329,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2300-0230",
+   "placement": 0.0158,
+   "coverage": 0.842,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2300-0460",
+   "placement": 0.0223,
+   "coverage": 0.8037,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2300-0690",
+   "placement": 0.0,
+   "coverage": 0.8363,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2300-0920",
+   "placement": 0.0,
+   "coverage": 0.9114,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2530-0000",
+   "placement": 0.0,
+   "coverage": 0.7794,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2530-0230",
+   "placement": 0.0,
+   "coverage": 0.7441,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2530-0460",
+   "placement": 0.0,
+   "coverage": 0.6723,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2530-0690",
+   "placement": 0.2522,
+   "coverage": 0.7633,
+   "openFindings": 47,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig2-t2530-0920",
+   "placement": 0.4022,
+   "coverage": 0.8221,
+   "openFindings": 47,
+   "unverified": 0.0011
+  },
+  {
+   "source": "fig2-t2530-1150",
+   "placement": 0.494,
+   "coverage": 0.8625,
+   "openFindings": 47,
+   "unverified": 0.0025
+  },
+  {
+   "source": "fig7-all",
+   "placement": 0.6261,
+   "coverage": 0.8615,
+   "openFindings": 27,
+   "unverified": 0.0008
+  },
+  {
+   "source": "fig7-t0000-0920",
+   "placement": 0.0,
+   "coverage": 0.9591,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0000-1150",
+   "placement": 0.2781,
+   "coverage": 0.9112,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0000-1380",
+   "placement": 0.4875,
+   "coverage": 0.9285,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0000-1610",
+   "placement": 0.6635,
+   "coverage": 0.94,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0000-1840",
+   "placement": 0.4634,
+   "coverage": 0.9414,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0000-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0000-2300",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-0920",
+   "placement": 0.1532,
+   "coverage": 0.9118,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-1150",
+   "placement": 0.0,
+   "coverage": 0.9284,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-1380",
+   "placement": 0.4552,
+   "coverage": 0.9307,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-1610",
+   "placement": 0.4453,
+   "coverage": 0.9065,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-1840",
+   "placement": 0.2249,
+   "coverage": 0.8262,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-2070",
+   "placement": 0.0435,
+   "coverage": 0.7166,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0230-2300",
+   "placement": 0.0,
+   "coverage": 0.7075,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-0690",
+   "placement": 0.4283,
+   "coverage": 1.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-0920",
+   "placement": 0.2038,
+   "coverage": 0.9284,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-1150",
+   "placement": 0.083,
+   "coverage": 0.9378,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-1380",
+   "placement": 0.1194,
+   "coverage": 0.9132,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-1610",
+   "placement": 0.1915,
+   "coverage": 0.8416,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-1840",
+   "placement": 0.135,
+   "coverage": 0.728,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-2070",
+   "placement": 0.0526,
+   "coverage": 0.6664,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0460-2300",
+   "placement": 0.0,
+   "coverage": 0.6504,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-0690",
+   "placement": 0.0,
+   "coverage": 0.8824,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-0920",
+   "placement": 0.4116,
+   "coverage": 0.9008,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-1150",
+   "placement": 0.6501,
+   "coverage": 0.9286,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-1380",
+   "placement": 0.6436,
+   "coverage": 0.8623,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-1610",
+   "placement": 0.8355,
+   "coverage": 0.7677,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-1840",
+   "placement": 1.0,
+   "coverage": 0.6928,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-2070",
+   "placement": 1.0,
+   "coverage": 0.6915,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0690-2300",
+   "placement": 1.0,
+   "coverage": 0.6783,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-0690",
+   "placement": 0.2988,
+   "coverage": 0.8831,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-0920",
+   "placement": 0.4866,
+   "coverage": 0.8925,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-1150",
+   "placement": 0.7552,
+   "coverage": 0.907,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-1380",
+   "placement": 0.9375,
+   "coverage": 0.8063,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-1610",
+   "placement": 1.0,
+   "coverage": 0.7569,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-1840",
+   "placement": 1.0,
+   "coverage": 0.8346,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-2070",
+   "placement": 1.0,
+   "coverage": 0.86,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t0920-2300",
+   "placement": 1.0,
+   "coverage": 0.8431,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-0460",
+   "placement": 0.8973,
+   "coverage": 0.863,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-0690",
+   "placement": 0.8927,
+   "coverage": 0.8966,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-0920",
+   "placement": 0.7338,
+   "coverage": 0.9106,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-1150",
+   "placement": 0.8289,
+   "coverage": 0.8783,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-1380",
+   "placement": 1.0,
+   "coverage": 0.8321,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-1610",
+   "placement": 1.0,
+   "coverage": 0.808,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-1840",
+   "placement": 1.0,
+   "coverage": 0.9373,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-2070",
+   "placement": 1.0,
+   "coverage": 0.9918,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1150-2300",
+   "placement": 1.0,
+   "coverage": 0.9953,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-0230",
+   "placement": 1.0,
+   "coverage": 0.9709,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-0460",
+   "placement": 0.9438,
+   "coverage": 0.9284,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-0690",
+   "placement": 0.7784,
+   "coverage": 0.9337,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-0920",
+   "placement": 0.7707,
+   "coverage": 0.9356,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-1150",
+   "placement": 1.0,
+   "coverage": 0.8697,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-1380",
+   "placement": 1.0,
+   "coverage": 0.8555,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-1610",
+   "placement": 1.0,
+   "coverage": 0.8715,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-1840",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1380-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1380-2300",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1610-0230",
+   "placement": 0.9021,
+   "coverage": 0.8987,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1610-0460",
+   "placement": 0.8834,
+   "coverage": 0.9581,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1610-0690",
+   "placement": 0.729,
+   "coverage": 0.9751,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1610-0920",
+   "placement": 0.7083,
+   "coverage": 0.9349,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1610-1150",
+   "placement": 0.6717,
+   "coverage": 0.8799,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1610-1380",
+   "placement": 0.0936,
+   "coverage": 0.7152,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1610-1610",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1610-1840",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1610-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1610-2300",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1840-0000",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1840-0230",
+   "placement": 0.9432,
+   "coverage": 0.9312,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1840-0460",
+   "placement": 0.7748,
+   "coverage": 0.94,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1840-0690",
+   "placement": 0.7654,
+   "coverage": 0.9406,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1840-0920",
+   "placement": 0.7606,
+   "coverage": 0.9337,
+   "openFindings": 27,
+   "unverified": 0.0005
+  },
+  {
+   "source": "fig7-t1840-1150",
+   "placement": 0.5227,
+   "coverage": 0.9597,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1840-1380",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t1840-1610",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1840-1840",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1840-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t1840-2300",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2070-0000",
+   "placement": 0.9071,
+   "coverage": 0.8691,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2070-0230",
+   "placement": 0.8858,
+   "coverage": 0.9403,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2070-0460",
+   "placement": 0.7263,
+   "coverage": 0.9477,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2070-0690",
+   "placement": 0.8253,
+   "coverage": 0.8832,
+   "openFindings": 27,
+   "unverified": 0.0006
+  },
+  {
+   "source": "fig7-t2070-0920",
+   "placement": 0.7002,
+   "coverage": 0.8617,
+   "openFindings": 27,
+   "unverified": 0.0011
+  },
+  {
+   "source": "fig7-t2070-1150",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2070-1380",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2070-1610",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2070-1840",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2070-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2070-2300",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2300-0000",
+   "placement": 1.0,
+   "coverage": 0.8816,
+   "openFindings": 27,
+   "unverified": 0.0011
+  },
+  {
+   "source": "fig7-t2300-0230",
+   "placement": 0.8219,
+   "coverage": 0.9081,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2300-0460",
+   "placement": 0.6308,
+   "coverage": 0.8871,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2300-0690",
+   "placement": 0.7273,
+   "coverage": 0.7759,
+   "openFindings": 27,
+   "unverified": 0.0061
+  },
+  {
+   "source": "fig7-t2300-0920",
+   "placement": 0.5418,
+   "coverage": 0.7579,
+   "openFindings": 27,
+   "unverified": 0.0132
+  },
+  {
+   "source": "fig7-t2300-1150",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2300-1840",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2300-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2300-2300",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2530-0000",
+   "placement": 0.4661,
+   "coverage": 0.856,
+   "openFindings": 27,
+   "unverified": 0.0132
+  },
+  {
+   "source": "fig7-t2530-0230",
+   "placement": 0.1408,
+   "coverage": 0.8969,
+   "openFindings": 27,
+   "unverified": 0.0026
+  },
+  {
+   "source": "fig7-t2530-0460",
+   "placement": 0.5673,
+   "coverage": 0.8417,
+   "openFindings": 27,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig7-t2530-0690",
+   "placement": 0.615,
+   "coverage": 0.7241,
+   "openFindings": 27,
+   "unverified": 0.0091
+  },
+  {
+   "source": "fig7-t2530-0920",
+   "placement": 0.9083,
+   "coverage": 0.5992,
+   "openFindings": 27,
+   "unverified": 0.0263
+  },
+  {
+   "source": "fig7-t2530-1840",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig7-t2530-2070",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 27,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig9a-all",
+   "placement": 0.5187,
+   "coverage": 0.8341,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0000-0000",
+   "placement": 0.0,
+   "coverage": 0.6219,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0000-0230",
+   "placement": 0.0,
+   "coverage": 0.7359,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0000-0460",
+   "placement": 0.0,
+   "coverage": 0.8514,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0000-0690",
+   "placement": 0.0388,
+   "coverage": 0.8725,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0230-0000",
+   "placement": 0.0,
+   "coverage": 0.6116,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0230-0230",
+   "placement": 0.0,
+   "coverage": 0.7158,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0230-0460",
+   "placement": 0.3709,
+   "coverage": 0.8641,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0230-0690",
+   "placement": 0.4486,
+   "coverage": 0.8656,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0460-0000",
+   "placement": 0.3648,
+   "coverage": 0.6713,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0460-0230",
+   "placement": 0.3572,
+   "coverage": 0.788,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0460-0460",
+   "placement": 0.576,
+   "coverage": 0.8954,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0460-0690",
+   "placement": 0.4878,
+   "coverage": 0.8917,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0690-0000",
+   "placement": 0.4137,
+   "coverage": 0.6716,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0690-0230",
+   "placement": 0.5003,
+   "coverage": 0.8169,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0690-0460",
+   "placement": 0.7277,
+   "coverage": 0.913,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0690-0690",
+   "placement": 0.4672,
+   "coverage": 0.9052,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0920-0000",
+   "placement": 0.3963,
+   "coverage": 0.77,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0920-0230",
+   "placement": 0.5032,
+   "coverage": 0.8869,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0920-0460",
+   "placement": 0.6721,
+   "coverage": 0.9516,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t0920-0690",
+   "placement": 1.0,
+   "coverage": 0.9352,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1150-0000",
+   "placement": 0.4015,
+   "coverage": 0.8151,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1150-0230",
+   "placement": 0.5187,
+   "coverage": 0.9169,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1150-0460",
+   "placement": 0.6949,
+   "coverage": 0.961,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1150-0690",
+   "placement": 1.0,
+   "coverage": 0.9581,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1380-0000",
+   "placement": 0.4158,
+   "coverage": 0.8386,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1380-0230",
+   "placement": 0.5454,
+   "coverage": 0.9108,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1380-0460",
+   "placement": 0.6841,
+   "coverage": 0.9269,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1380-0690",
+   "placement": 1.0,
+   "coverage": 0.9311,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1610-0000",
+   "placement": 0.4245,
+   "coverage": 0.8083,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1610-0230",
+   "placement": 0.5941,
+   "coverage": 0.8858,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1610-0460",
+   "placement": 0.6869,
+   "coverage": 0.9182,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1610-0690",
+   "placement": 0.467,
+   "coverage": 0.9259,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1840-0000",
+   "placement": 0.4492,
+   "coverage": 0.876,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1840-0230",
+   "placement": 0.6646,
+   "coverage": 0.879,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1840-0460",
+   "placement": 0.7126,
+   "coverage": 0.8509,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t1840-0690",
+   "placement": 0.4875,
+   "coverage": 0.8183,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2070-0000",
+   "placement": 0.5006,
+   "coverage": 0.8204,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2070-0230",
+   "placement": 0.7339,
+   "coverage": 0.8807,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2070-0460",
+   "placement": 0.7327,
+   "coverage": 0.8453,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2070-0690",
+   "placement": 0.5404,
+   "coverage": 0.8013,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2300-0000",
+   "placement": 0.4806,
+   "coverage": 0.8939,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2300-0230",
+   "placement": 0.7792,
+   "coverage": 0.8992,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2300-0460",
+   "placement": 0.7795,
+   "coverage": 0.8637,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2300-0690",
+   "placement": 0.5145,
+   "coverage": 0.7989,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2530-0000",
+   "placement": 0.4851,
+   "coverage": 0.8466,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2530-0230",
+   "placement": 1.0,
+   "coverage": 0.9138,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2530-0460",
+   "placement": 0.7924,
+   "coverage": 0.8458,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2530-0690",
+   "placement": 0.065,
+   "coverage": 0.7313,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2760-0000",
+   "placement": 0.497,
+   "coverage": 0.8285,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2760-0230",
+   "placement": 0.6298,
+   "coverage": 0.9038,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2760-0460",
+   "placement": 0.1794,
+   "coverage": 0.7896,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2760-0690",
+   "placement": 0.0964,
+   "coverage": 0.6159,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2990-0000",
+   "placement": 0.5311,
+   "coverage": 0.7859,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2990-0230",
+   "placement": 0.0,
+   "coverage": 0.8427,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2990-0460",
+   "placement": 0.0,
+   "coverage": 0.7024,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9a-t2990-0690",
+   "placement": 0.1002,
+   "coverage": 0.5654,
+   "openFindings": 11,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-all",
+   "placement": 0.2502,
+   "coverage": 0.7849,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0000-0000",
+   "placement": 0.0,
+   "coverage": 0.7129,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0000-0230",
+   "placement": 0.0,
+   "coverage": 0.6661,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0000-0460",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0230-0000",
+   "placement": 0.0,
+   "coverage": 0.9663,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0230-0230",
+   "placement": 0.0,
+   "coverage": 0.9448,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0230-0460",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0460-0000",
+   "placement": 1.0,
+   "coverage": 0.9969,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0460-0230",
+   "placement": 0.0,
+   "coverage": 0.9973,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0460-0460",
+   "placement": 0.0,
+   "coverage": 0.9996,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0690-0000",
+   "placement": 0.0167,
+   "coverage": 0.9697,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0690-0230",
+   "placement": 0.0,
+   "coverage": 0.9709,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0690-0460",
+   "placement": 0.0,
+   "coverage": 0.9368,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0690-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig9b-t0920-0000",
+   "placement": 0.0276,
+   "coverage": 0.9719,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0920-0230",
+   "placement": 0.3665,
+   "coverage": 0.9726,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0920-0460",
+   "placement": 0.0025,
+   "coverage": 0.954,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t0920-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1150-0000",
+   "placement": 0.2858,
+   "coverage": 0.9287,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1150-0230",
+   "placement": 0.8949,
+   "coverage": 0.9497,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1150-0460",
+   "placement": 0.3013,
+   "coverage": 0.9226,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1150-0690",
+   "placement": 0.1567,
+   "coverage": 0.7763,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1380-0000",
+   "placement": 0.8782,
+   "coverage": 0.85,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1380-0230",
+   "placement": 1.0,
+   "coverage": 0.8514,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1380-0460",
+   "placement": 1.0,
+   "coverage": 0.8463,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1380-0690",
+   "placement": 1.0,
+   "coverage": 0.7428,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1610-0000",
+   "placement": 1.0,
+   "coverage": 0.8719,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1610-0230",
+   "placement": 1.0,
+   "coverage": 0.8736,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1610-0460",
+   "placement": 0.9768,
+   "coverage": 0.8585,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1610-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1840-0000",
+   "placement": 0.8846,
+   "coverage": 0.8275,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1840-0230",
+   "placement": 0.6761,
+   "coverage": 0.8047,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1840-0460",
+   "placement": 0.4074,
+   "coverage": 0.7764,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t1840-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig9b-t2070-0000",
+   "placement": 0.1881,
+   "coverage": 0.7021,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2070-0230",
+   "placement": 0.1448,
+   "coverage": 0.6972,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2070-0460",
+   "placement": 0.0,
+   "coverage": 0.6731,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2070-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig9b-t2300-0000",
+   "placement": 0.1891,
+   "coverage": 0.7065,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2300-0230",
+   "placement": 0.1479,
+   "coverage": 0.7094,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2300-0460",
+   "placement": 0.0,
+   "coverage": 0.6837,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2300-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 1.0
+  },
+  {
+   "source": "fig9b-t2530-0000",
+   "placement": 0.1889,
+   "coverage": 0.7157,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2530-0230",
+   "placement": 0.3698,
+   "coverage": 0.6952,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2530-0460",
+   "placement": 0.4437,
+   "coverage": 0.6656,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2530-0690",
+   "placement": 0.0,
+   "coverage": 0.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2760-0000",
+   "placement": 0.1872,
+   "coverage": 0.6909,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2760-0230",
+   "placement": 0.3359,
+   "coverage": 0.7074,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2760-0460",
+   "placement": 0.4243,
+   "coverage": 0.6829,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2760-0690",
+   "placement": 0.0,
+   "coverage": 1.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2990-0000",
+   "placement": 0.1969,
+   "coverage": 0.6543,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2990-0230",
+   "placement": 0.2978,
+   "coverage": 0.6695,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2990-0460",
+   "placement": 0.4369,
+   "coverage": 0.6599,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t2990-0690",
+   "placement": 1.0,
+   "coverage": 1.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3220-0000",
+   "placement": 0.1926,
+   "coverage": 0.6136,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3220-0230",
+   "placement": 0.188,
+   "coverage": 0.5875,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3220-0460",
+   "placement": 0.4393,
+   "coverage": 0.6352,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3220-0690",
+   "placement": 1.0,
+   "coverage": 1.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3450-0000",
+   "placement": 0.0,
+   "coverage": 0.5707,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3450-0230",
+   "placement": 0.0,
+   "coverage": 0.5519,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3450-0460",
+   "placement": 0.4172,
+   "coverage": 0.6208,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "fig9b-t3450-0690",
+   "placement": 1.0,
+   "coverage": 1.0,
+   "openFindings": 6,
+   "unverified": 0.0
+  },
+  {
+   "source": "m13-photo",
+   "placement": 0.9999,
+   "coverage": 0.9559,
+   "openFindings": 3,
+   "unverified": 0.2105
+  }
+ ],
+ "modelSha256": "50da896946cd864529f646118fd053206c3d334e38d454fb2971b3bc750cc6f0",
+ "status": "done",
+ "shotCount": 313,
+ "durationS": 770.98,
+ "inkWeightedF1": 0.8341
+}

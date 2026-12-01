@@ -1,0 +1,122 @@
+{
+ "r12_v12": {
+  "round": 12,
+  "modelVersion": 12,
+  "shotCount": 306,
+  "durationS": 127.16,
+  "inkWeightedF1": 0.7995,
+  "families": {
+   "fig1": {
+    "count": 43,
+    "mean_f1": 0.7413,
+    "ink_f1": 0.7662,
+    "precision": 0.8959,
+    "recall": 0.6401
+   },
+   "fig2": {
+    "count": 38,
+    "mean_f1": 0.7622,
+    "ink_f1": 0.7637,
+    "precision": 0.7026,
+    "recall": 0.8369
+   },
+   "fig7": {
+    "count": 106,
+    "mean_f1": 0.6251,
+    "ink_f1": 0.8484,
+    "precision": 0.6715,
+    "recall": 0.5989
+   },
+   "fig9a": {
+    "count": 57,
+    "mean_f1": 0.8369,
+    "ink_f1": 0.8436,
+    "precision": 0.8443,
+    "recall": 0.8345
+   },
+   "fig9b": {
+    "count": 62,
+    "mean_f1": 0.5922,
+    "ink_f1": 0.7088,
+    "precision": 0.6368,
+    "recall": 0.5652
+   }
+  },
+  "mean_f1": 0.6912,
+  "plates_mean_f1": 0.6912,
+  "plates_ink_f1": 0.7995
+ },
+ "r18_v13": {
+  "round": 18,
+  "modelVersion": 13,
+  "shotCount": 7,
+  "durationS": 958.59,
+  "inkWeightedF1": 0.9651,
+  "families": {
+   "m13": {
+    "count": 7,
+    "mean_f1": 0.9731,
+    "ink_f1": 0.9651,
+    "precision": 0.9965,
+    "recall": 0.9517
+   }
+  },
+  "mean_f1": 0.9731,
+  "plates_mean_f1": null,
+  "plates_ink_f1": null
+ },
+ "r19_v14": {
+  "round": 19,
+  "modelVersion": 14,
+  "shotCount": 313,
+  "durationS": 770.98,
+  "inkWeightedF1": 0.8341,
+  "families": {
+   "fig1": {
+    "count": 43,
+    "mean_f1": 0.7659,
+    "ink_f1": 0.8022,
+    "precision": 0.8637,
+    "recall": 0.6988
+   },
+   "fig2": {
+    "count": 38,
+    "mean_f1": 0.7413,
+    "ink_f1": 0.7406,
+    "precision": 0.6394,
+    "recall": 0.8862
+   },
+   "fig7": {
+    "count": 106,
+    "mean_f1": 0.6258,
+    "ink_f1": 0.848,
+    "precision": 0.6206,
+    "recall": 0.6462
+   },
+   "fig9a": {
+    "count": 57,
+    "mean_f1": 0.8138,
+    "ink_f1": 0.8198,
+    "precision": 0.8017,
+    "recall": 0.8327
+   },
+   "fig9b": {
+    "count": 62,
+    "mean_f1": 0.6613,
+    "ink_f1": 0.779,
+    "precision": 0.6493,
+    "recall": 0.6874
+   },
+   "m13": {
+    "count": 7,
+    "mean_f1": 0.9822,
+    "ink_f1": 0.9768,
+    "precision": 0.9978,
+    "recall": 0.9677
+   }
+  },
+  "mean_f1": 0.7083,
+  "plates_mean_f1": 0.702,
+  "plates_ink_f1": 0.8137
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "shot": "m13-arch",
+ "source": "m13-photo",
+ "cameraVersion": 1,
+ "precision": 1.0,
+ "recall": 0.9246,
+ "f1": 0.9608,
+ "modelPx": 1430640,
+ "inkPx": 189407,
+ "groups": [
+  {
+   "element": "buildingelementproxy:bow_a:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 2835,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.866322,
+     -0.455958,
+     0.203934
+    ]
+   ],
+   "worldMin": [
+    -16.896,
+    8.86,
+    54.997
+   ],
+   "worldMax": [
+    -8.86,
+    16.896,
+    88.221
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_c:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 1012,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.858725,
+     -0.464837,
+     0.21568
+    ]
+   ],
+   "worldMin": [
+    -32.576,
+    18.632,
+    54.935
+   ],
+   "worldMax": [
+    -18.632,
+    32.576,
+    98.451
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_d:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 1833,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.812649,
+     -0.511453,
+     0.279315
+    ]
+   ],
+   "worldMin": [
+    -32.573,
+    8.86,
+    54.925
+   ],
+   "worldMax": [
+    -21.07,
+    16.897,
+    88.266
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_ix:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 2699,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.911009,
+     -0.39333,
+     0.123912
+    ]
+   ],
+   "worldMin": [
+    -16.473,
+    11.106,
+    54.867
+   ],
+   "worldMax": [
+    -9.301,
+    32.203,
+    88.34
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_ox:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 3455,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.830043,
+     -0.49514,
+     0.256643
+    ]
+   ],
+   "worldMin": [
+    -32.201,
+    7.66,
+    54.872
+   ],
+   "worldMax": [
+    -19.042,
+    32.208,
+    98.576
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_iy:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 5951,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -32.203,
+    9.295,
+    54.867
+   ],
+   "worldMax": [
+    -9.223,
+    16.473,
+    88.377
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_oy:buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 2253,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.895616,
+     -0.417315,
+     0.154012
+    ]
+   ],
+   "worldMin": [
+    -32.208,
+    19.042,
+    54.872
+   ],
+   "worldMax": [
+    -7.66,
+    32.201,
+    98.576
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_a:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 463,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -19.659,
+    -19.659,
+    47.934
+   ],
+   "worldMax": [
+    -13.007,
+    -13.007,
+    66.262
+   ]
+  },
+  {
+   "element": "buildingelementproxy:pier_nw:buildingelementproxy:tower:storey:ground",
+   "pixels": 6561,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -56.305,
+    6.195,
+    -0.07
+   ],
+   "worldMax": [
+    -6.195,
+    56.305,
+    113.278
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_ix:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 188,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -19.474,
+    -34.24,
+    47.794
+   ],
+   "worldMax": [
+    -15.999,
+    -16.232,
+    55.467
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_b:buildingelementproxy:pier_se:buildingelementproxy:tower:storey:ground",
+   "pixels": 16265,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.973969,
+     -0.20738,
+     -0.091531
+    ]
+   ],
+   "worldMin": [
+    23.889,
+    -56.683,
+    3.891
+   ],
+   "worldMax": [
+    41.683,
+    -38.889,
+    37.378
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_ix:buildingelementproxy:pier_se:buildingelementproxy:tower:storey:ground",
+   "pixels": 1261,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    15.999,
+    -42.452,
+    25.947
+   ],
+   "worldMax": [
+    30.574,
+    -16.232,
+    55.467
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_oy:buildingelementproxy:pier_se:buildingelementproxy:tower:storey:ground",
+   "pixels": 726,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.976819,
+     -0.150346,
+     -0.152381
+    ]
+   ],
+   "worldMin": [
+    27.387,
+    -50.883,
+    14.871
+   ],
+   "worldMax": [
+    50.866,
+    -39.264,
+    37.313
+   ]
+  },
+  {
+   "element": "buildingelementproxy:pier_se:buildingelementproxy:tower:storey:ground",
+   "pixels": 419,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.968829,
+     -0.065632,
+     -0.238877
+    ]
+   ],
+   "worldMin": [
+    6.195,
+    -56.305,
+    4.02
+   ],
+   "worldMax": [
+    56.305,
+    -6.195,
+    108.44
+   ]
+  },
+  {
+   "element": "buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 7250,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -35.467,
+    -37.648,
+    41.06
+   ],
+   "worldMax": [
+    35.467,
+    35.467,
+    55.13
+   ]
+  },
+  {
+   "element": "member:arch_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 33582,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -40.338,
+    -57.355,
+    1.92
+   ],
+   "worldMax": [
+    37.196,
+    -37.402,
+    41.17
+   ]
+  },
+  {
+   "element": "slab:deck1_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 33211,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -35.348,
+    -35.348,
+    54.83
+   ],
+   "worldMax": [
+    35.348,
+    -16.348,
+    55.13
+   ]
+  },
+  {
+   "element": "slab:deck1_n:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 60,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -35.348,
+    16.348,
+    54.83
+   ],
+   "worldMax": [
+    35.348,
+    35.348,
+    55.13
+   ]
+  },
+  {
+   "element": "slab:deck1_w:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 31064,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -35.348,
+    -16.348,
+    54.83
+   ],
+   "worldMax": [
+    -16.348,
+    16.348,
+    55.13
+   ]
+  },
+  {
+   "element": "buildingelementproxy:first_band_w:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 113,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     0.955494,
+     0.294941,
+     -0.006368
+    ],
+    [
+     -0.203103,
+     0.642012,
+     -0.739303
+    ]
+   ],
+   "worldMin": [
+    -35.467,
+    -35.457,
+    52.73
+   ],
+   "worldMax": [
+    -33.657,
+    35.457,
+    55.078
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "boxPx": [
+    87,
+    1025,
+    215,
+    1127
+   ],
+   "areaPx": 5948,
+   "worldMin": [
+    -19.528,
+    -6.275,
+    55.331
+   ],
+   "worldMax": [
+    -12.027,
+    -5.63,
+    63.008
+   ]
+  }
+ ],
+ "overlay": "rounds/19/overlays/m13-arch.webp"
+}

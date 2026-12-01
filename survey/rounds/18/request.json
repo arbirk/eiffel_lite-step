@@ -1,0 +1,17 @@
+{
+ "version": "1.1",
+ "n": 18,
+ "modelFile": "v13.ifc",
+ "modelVersion": 13,
+ "requestedBy": "person",
+ "requestedAt": "2026-11-25T07:50:30Z",
+ "shots": [
+  "m13-all",
+  "m13-face-lattice",
+  "m13-corner-bow",
+  "m13-arch",
+  "m13-first-band",
+  "m13-second",
+  "m13-shaft"
+ ]
+}

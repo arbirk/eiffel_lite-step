@@ -1,0 +1,9 @@
+{
+ "version": "1.0",
+ "id": "q-confirm-m13-corbels",
+ "kind": "confirm",
+ "blocking": false,
+ "askedAt": "2026-11-25T07:30:51Z",
+ "question": "On the 1st floor band, does each corbel stand above a vertical of the girder below, or halfway between two? The photo says halfway; the camera is not sure enough to tell.",
+ "source": "m13-photo"
+}

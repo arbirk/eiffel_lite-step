@@ -1,0 +1,232 @@
+{
+ "shot": "fig7-t1840-0920",
+ "source": "fig7-t1840-0920",
+ "cameraVersion": 1,
+ "precision": 0.9868,
+ "recall": 0.9379,
+ "f1": 0.9617,
+ "modelPx": 62984,
+ "inkPx": 49438,
+ "groups": [
+  {
+   "element": "member:face_oy_x1_02:buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 8420,
+   "support": 0.6873,
+   "measuredAxes": [
+    [
+     -0.75765,
+     -0.0,
+     -0.652661
+    ]
+   ],
+   "shiftMm": [
+    -120,
+    -120
+   ],
+   "supportShifted": 0.9763,
+   "shiftWorldMm": [
+    -120,
+    0,
+    -120
+   ],
+   "worldMin": [
+    -45.763,
+    -51.079,
+    14.917
+   ],
+   "worldMax": [
+    -35.385,
+    -45.069,
+    26.343
+   ]
+  },
+  {
+   "element": "member:face_oy_bar_02:buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 3740,
+   "support": 0.9339,
+   "measuredAxes": [
+    [
+     -0.029602,
+     0.0,
+     0.999562
+    ]
+   ],
+   "worldMin": [
+    -50.714,
+    -50.989,
+    14.855
+   ],
+   "worldMax": [
+    -35.714,
+    -50.439,
+    15.405
+   ]
+  },
+  {
+   "element": "member:seg_01:buildingelementproxy:bow_b:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 6714,
+   "support": 0.9801,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -41.659,
+    -56.659,
+    3.901
+   ],
+   "worldMax": [
+    -35.199,
+    -50.199,
+    15.359
+   ]
+  },
+  {
+   "element": "member:seg_02:buildingelementproxy:bow_b:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 16449,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.901097,
+     0.0,
+     0.433618
+    ]
+   ],
+   "worldMin": [
+    -36.231,
+    -51.231,
+    14.905
+   ],
+   "worldMax": [
+    -29.917,
+    -44.917,
+    26.355
+   ]
+  },
+  {
+   "element": "member:face_oy_x2_01:buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 5168,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.509357,
+     0.0,
+     0.860556
+    ]
+   ],
+   "worldMin": [
+    -56.355,
+    -56.47,
+    3.864
+   ],
+   "worldMax": [
+    -35.503,
+    -50.388,
+    15.396
+   ]
+  },
+  {
+   "element": "member:face_oy_midbar_02:buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 6411,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.005996,
+     0.0,
+     0.999982
+    ]
+   ],
+   "worldMin": [
+    -48.074,
+    -48.349,
+    20.355
+   ],
+   "worldMax": [
+    -33.074,
+    -47.799,
+    20.905
+   ]
+  },
+  {
+   "element": "member:face_oy_x2_02:buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 4858,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.41691,
+     0.0,
+     0.908948
+    ]
+   ],
+   "worldMin": [
+    -50.925,
+    -51.039,
+    14.864
+   ],
+   "worldMax": [
+    -30.223,
+    -45.109,
+    26.396
+   ]
+  },
+  {
+   "element": "member:face_oy_midstrut_02:buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 2261,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -43.602,
+    -51.102,
+    14.962
+   ],
+   "worldMax": [
+    -37.546,
+    -45.046,
+    26.298
+   ]
+  },
+  {
+   "element": "member:intrados:member:arch_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 8963,
+   "support": 1.0,
+   "measuredAxes": [
+    [
+     -0.901135,
+     0.0,
+     0.433539
+    ]
+   ],
+   "worldMin": [
+    -37.145,
+    -57.329,
+    1.934
+   ],
+   "worldMax": [
+    37.152,
+    -39.101,
+    37.6
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/12/overlays/fig7-t1840-0920.webp"
+}

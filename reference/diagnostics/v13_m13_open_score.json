@@ -1,0 +1,66 @@
+{
+ "face-lattice": {
+  "v12": {
+   "open_precision": 0.538,
+   "open_recall": 0.784,
+   "F": 0.638,
+   "sky_share_photo": 0.11,
+   "open_share_model": 0.167
+  },
+  "v13": {
+   "open_precision": 0.371,
+   "open_recall": 0.899,
+   "F": 0.526,
+   "sky_share_photo": 0.11,
+   "open_share_model": 0.292
+  }
+ },
+ "first-band": {
+  "v12": {
+   "open_precision": 0.834,
+   "open_recall": 0.952,
+   "F": 0.889,
+   "sky_share_photo": 0.141,
+   "open_share_model": 0.16
+  },
+  "v13": {
+   "open_precision": 0.779,
+   "open_recall": 0.953,
+   "F": 0.857,
+   "sky_share_photo": 0.141,
+   "open_share_model": 0.169
+  }
+ },
+ "second": {
+  "v12": {
+   "open_precision": 0.81,
+   "open_recall": 0.981,
+   "F": 0.887,
+   "sky_share_photo": 0.304,
+   "open_share_model": 0.372
+  },
+  "v13": {
+   "open_precision": 0.818,
+   "open_recall": 0.98,
+   "F": 0.892,
+   "sky_share_photo": 0.304,
+   "open_share_model": 0.368
+  }
+ },
+ "shaft": {
+  "v12": {
+   "open_precision": 0.982,
+   "open_recall": 0.98,
+   "F": 0.981,
+   "sky_share_photo": 0.637,
+   "open_share_model": 0.637
+  },
+  "v13": {
+   "open_precision": 0.982,
+   "open_recall": 0.98,
+   "F": 0.981,
+   "sky_share_photo": 0.637,
+   "open_share_model": 0.637
+  }
+ }
+}

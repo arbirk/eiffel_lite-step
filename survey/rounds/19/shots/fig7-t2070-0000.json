@@ -1,0 +1,78 @@
+{
+ "shot": "fig7-t2070-0000",
+ "source": "fig7-t2070-0000",
+ "cameraVersion": 1,
+ "precision": 0.9627,
+ "recall": 0.8691,
+ "f1": 0.9135,
+ "modelPx": 19201,
+ "inkPx": 15748,
+ "groups": [
+  {
+   "element": "buildingelementproxy:bow_c:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 17417,
+   "support": 0.9193,
+   "measuredAxes": [
+    [
+     -0.91287,
+     0.0,
+     0.408251
+    ]
+   ],
+   "worldMin": [
+    -56.683,
+    -56.683,
+    3.891
+   ],
+   "worldMax": [
+    -44.903,
+    -44.903,
+    26.36
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 1784,
+   "support": 0.6962,
+   "measuredAxes": [
+    [
+     -0.990401,
+     -0.0,
+     -0.138222
+    ]
+   ],
+   "worldMin": [
+    -56.296,
+    -56.315,
+    3.872
+   ],
+   "worldMax": [
+    -35.561,
+    -50.542,
+    15.388
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "boxPx": [
+    221,
+    320,
+    309,
+    448
+   ],
+   "areaPx": 1794,
+   "worldMin": [
+    -56.937,
+    -54.113,
+    6.744
+   ],
+   "worldMax": [
+    -54.831,
+    -54.113,
+    9.807
+   ]
+  }
+ ],
+ "overlay": "rounds/19/overlays/fig7-t2070-0000.webp"
+}

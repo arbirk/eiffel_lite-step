@@ -1,0 +1,83 @@
+{
+ "shot": "fig9b-t0920-0690",
+ "source": "fig9b-t0920-0690",
+ "cameraVersion": 1,
+ "precision": 0.0,
+ "recall": 0.0,
+ "f1": 0.0,
+ "modelPx": 11938,
+ "inkPx": 190,
+ "groups": [
+  {
+   "element": "buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 11026,
+   "support": 0.0,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    2129,
+    2416
+   ],
+   "supportShifted": 0.1861,
+   "shiftWorldMm": [
+    2129,
+    0,
+    2416
+   ],
+   "worldMin": [
+    -9.405,
+    -9.495,
+    271.2
+   ],
+   "worldMax": [
+    9.495,
+    9.405,
+    277.735
+   ]
+  },
+  {
+   "element": "slab:deck3:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 912,
+   "support": 0.0,
+   "measuredAxes": [
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    0,
+    5214
+   ],
+   "supportShifted": 0.1721,
+   "shiftWorldMm": [
+    0,
+    0,
+    5214
+   ],
+   "worldMin": [
+    -9.325,
+    -9.325,
+    273.58
+   ],
+   "worldMax": [
+    9.325,
+    9.325,
+    273.88
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig9b-t0920-0690.webp"
+}

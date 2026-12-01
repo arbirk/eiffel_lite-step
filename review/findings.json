@@ -1,0 +1,22 @@
+{
+ "version": "1.0",
+ "model": "output.ifc",
+ "ifcSha256": "50da896946cd864529f646118fd053206c3d334e38d454fb2971b3bc750cc6f0",
+ "steps": {
+  "validate": {
+   "errors": 0,
+   "seconds": 40.8
+  },
+  "triage": {
+   "elements": 2822,
+   "pairs": 30826,
+   "exact": 0,
+   "notMeasured": 0,
+   "unchecked": 0,
+   "seconds": 2.06
+  }
+ },
+ "openErrors": 0,
+ "groups": [],
+ "findings": []
+}

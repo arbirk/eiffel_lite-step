@@ -1,0 +1,13 @@
+{
+ "shot": "fig7-t1840-2300",
+ "source": "fig7-t1840-2300",
+ "cameraVersion": 1,
+ "precision": 0.0,
+ "recall": 0.0,
+ "f1": 0.0,
+ "modelPx": 0,
+ "inkPx": 0,
+ "groups": [],
+ "missing": [],
+ "overlay": "rounds/12/overlays/fig7-t1840-2300.webp"
+}

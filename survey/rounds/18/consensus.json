@@ -1,0 +1,424 @@
+{
+ "shifts": [
+  {
+   "element": "member:rail:buildingelementproxy:first_band_e:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -3481975919,
+    11521777212,
+    10955853384
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.0973,
+     -0.701,
+     0.7065
+    ],
+    [
+     0.2139,
+     -0.708,
+     -0.6731
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-face-lattice",
+    "m13-first-band"
+   ],
+   "agreeing": 3,
+   "measured": 3,
+   "residualMm": 0
+  },
+  {
+   "element": "member:seg_10:buildingelementproxy:bow_c:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    133583,
+    -16575,
+    59875
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     0.9014,
+     -0.1225,
+     0.4152
+    ],
+    [
+     -0.214,
+     0.7077,
+     0.6733
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-first-band",
+    "m13-second"
+   ],
+   "agreeing": 3,
+   "measured": 3,
+   "residualMm": 0
+  },
+  {
+   "element": "member:bottom:beam:girder3_e:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -2144,
+    -203,
+    -468
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.2311,
+     0.4364,
+     0.8696
+    ],
+    [
+     -0.0124,
+     -0.895,
+     0.4459
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:bottom:beam:girder3_n:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -383,
+    -2248,
+    2241
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     0.9928,
+     -0.0838,
+     0.0858
+    ],
+    [
+     -0.0016,
+     0.7061,
+     0.7081
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:bottom:beam:girder3_w:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    2303,
+    135,
+    590
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.0567,
+     0.9984,
+     -0.0071
+    ],
+    [
+     -0.2477,
+     -0.0071,
+     0.9688
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:corbel_e_r:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -1968,
+    2394,
+    -3142
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     0.5426,
+     0.7964,
+     0.2671
+    ],
+    [
+     -0.7119,
+     0.2671,
+     0.6495
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:corbel_n_r:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    437,
+    -789,
+    968
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.7316,
+     0.3278,
+     0.5977
+    ],
+    [
+     -0.5962,
+     -0.7329,
+     -0.3278
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:corbel_w_l:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    1068,
+    -379,
+    738
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.2806,
+     -0.956,
+     -0.0856
+    ],
+    [
+     -0.5458,
+     0.0856,
+     0.8335
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:stanchion_01:buildingelementproxy:first_band_e:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -2993,
+    -699,
+    -216
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.227,
+     0.9739,
+     -0.0081
+    ],
+    [
+     -0.0701,
+     -0.0081,
+     0.9975
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-first-band"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:stanchion_18:buildingelementproxy:first_band_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -2787,
+    -1814,
+    1021
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.1314,
+     0.6622,
+     -0.7377
+    ],
+    [
+     -0.214,
+     0.7077,
+     0.6733
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-first-band"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:top:beam:girder3_n:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -366,
+    -2107,
+    2099
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.7033,
+     0.5592,
+     0.439
+    ],
+    [
+     0.7004,
+     0.439,
+     0.5629
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "member:top:beam:girder3_w:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    2217,
+    128,
+    570
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.2484,
+     -0.0071,
+     0.9686
+    ],
+    [
+     0.056,
+     -0.9984,
+     0.0071
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  }
+ ],
+ "extra": [],
+ "missingCells": []
+}

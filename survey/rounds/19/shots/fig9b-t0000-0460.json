@@ -1,0 +1,36 @@
+{
+ "shot": "fig9b-t0000-0460",
+ "source": "fig9b-t0000-0460",
+ "cameraVersion": 1,
+ "precision": 0.0,
+ "recall": 0.0,
+ "f1": 0.0,
+ "modelPx": 336,
+ "inkPx": 0,
+ "groups": [
+  {
+   "element": "buildingelementproxy:campanile:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 336,
+   "support": 0.0,
+   "measuredAxes": [
+    [
+     -0.905917,
+     -0.0,
+     -0.423455
+    ]
+   ],
+   "worldMin": [
+    0.453,
+    -1.535,
+    288.937
+   ],
+   "worldMax": [
+    2.914,
+    0.09,
+    296.551
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig9b-t0000-0460.webp"
+}

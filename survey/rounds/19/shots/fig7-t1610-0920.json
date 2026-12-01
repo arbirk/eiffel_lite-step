@@ -1,0 +1,132 @@
+{
+ "shot": "fig7-t1610-0920",
+ "source": "fig7-t1610-0920",
+ "cameraVersion": 1,
+ "precision": 0.8681,
+ "recall": 0.9349,
+ "f1": 0.9003,
+ "modelPx": 75477,
+ "inkPx": 67069,
+ "groups": [
+  {
+   "element": "buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 12368,
+   "support": 0.4332,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    5839,
+    0
+   ],
+   "supportShifted": 0.8172,
+   "shiftWorldMm": [
+    5839,
+    0,
+    0
+   ],
+   "worldMin": [
+    -56.305,
+    -56.305,
+    -0.07
+   ],
+   "worldMax": [
+    -6.195,
+    -6.195,
+    113.278
+   ]
+  },
+  {
+   "element": "member:arch_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 9645,
+   "support": 0.7092,
+   "measuredAxes": [
+    [
+     -0.877707,
+     0.0,
+     0.479197
+    ]
+   ],
+   "shiftMm": [
+    -1053,
+    574
+   ],
+   "supportShifted": 0.9936,
+   "shiftWorldMm": [
+    -1053,
+    0,
+    574
+   ],
+   "worldMin": [
+    -40.338,
+    -57.355,
+    1.92
+   ],
+   "worldMax": [
+    37.196,
+    -37.402,
+    41.17
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_b:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 24020,
+   "support": 0.9922,
+   "measuredAxes": [
+    [
+     -0.90889,
+     0.0,
+     0.417036
+    ]
+   ],
+   "worldMin": [
+    -36.25,
+    -51.25,
+    14.898
+   ],
+   "worldMax": [
+    -23.889,
+    -38.889,
+    37.378
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_oy:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "pixels": 29425,
+   "support": 0.9972,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -50.866,
+    -50.883,
+    14.871
+   ],
+   "worldMax": [
+    -30.191,
+    -39.264,
+    37.313
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig7-t1610-0920.webp"
+}

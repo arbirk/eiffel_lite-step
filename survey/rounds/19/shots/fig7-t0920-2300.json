@@ -1,0 +1,78 @@
+{
+ "shot": "fig7-t0920-2300",
+ "source": "fig7-t0920-2300",
+ "cameraVersion": 1,
+ "precision": 0.9186,
+ "recall": 0.8431,
+ "f1": 0.8792,
+ "modelPx": 40238,
+ "inkPx": 44704,
+ "groups": [
+  {
+   "element": "buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 13750,
+   "support": 0.8,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    -359,
+    -3254
+   ],
+   "supportShifted": 0.9574,
+   "shiftWorldMm": [
+    -359,
+    0,
+    -3254
+   ],
+   "worldMin": [
+    -22.526,
+    -37.648,
+    41.06
+   ],
+   "worldMax": [
+    22.526,
+    -33.995,
+    48.13
+   ]
+  },
+  {
+   "element": "member:arch_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 26484,
+   "support": 0.9482,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -40.338,
+    -57.355,
+    1.92
+   ],
+   "worldMax": [
+    37.196,
+    -37.402,
+    41.17
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig7-t0920-2300.webp"
+}

@@ -1,0 +1,132 @@
+{
+ "shot": "fig9a-t1610-0230",
+ "source": "fig9a-t1610-0230",
+ "cameraVersion": 1,
+ "precision": 0.8463,
+ "recall": 0.8858,
+ "f1": 0.8656,
+ "modelPx": 57562,
+ "inkPx": 61742,
+ "groups": [
+  {
+   "element": "buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 15663,
+   "support": 0.5821,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    -1219,
+    0
+   ],
+   "supportShifted": 0.7807,
+   "shiftWorldMm": [
+    -1219,
+    0,
+    0
+   ],
+   "worldMin": [
+    -14.422,
+    -14.422,
+    113.21
+   ],
+   "worldMax": [
+    14.422,
+    14.422,
+    262.348
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_corner_sw:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 7704,
+   "support": 0.6038,
+   "measuredAxes": [
+    [
+     -0.999593,
+     0.0,
+     0.028523
+    ]
+   ],
+   "shiftMm": [
+    -120,
+    0
+   ],
+   "supportShifted": 0.831,
+   "shiftWorldMm": [
+    -120,
+    0,
+    0
+   ],
+   "worldMin": [
+    -9.474,
+    -9.474,
+    176.718
+   ],
+   "worldMax": [
+    -7.774,
+    -7.774,
+    196.254
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_mid_s:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 11479,
+   "support": 0.9662,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "worldMin": [
+    -0.297,
+    -9.297,
+    176.723
+   ],
+   "worldMax": [
+    0.297,
+    -7.941,
+    196.246
+   ]
+  },
+  {
+   "element": "buildingelementproxy:face_s:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 22716,
+   "support": 0.9954,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -9.185,
+    -9.072,
+    176.501
+   ],
+   "worldMax": [
+    9.185,
+    -8.173,
+    196.403
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig9a-t1610-0230.webp"
+}

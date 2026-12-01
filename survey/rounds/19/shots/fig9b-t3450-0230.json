@@ -1,0 +1,152 @@
+{
+ "shot": "fig9b-t3450-0230",
+ "source": "fig9b-t3450-0230",
+ "cameraVersion": 1,
+ "precision": 0.5336,
+ "recall": 0.5519,
+ "f1": 0.5426,
+ "modelPx": 34947,
+ "inkPx": 35325,
+ "groups": [
+  {
+   "element": "buildingelementproxy:face_s:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 18544,
+   "support": 0.4089,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -7.553,
+    -7.427,
+    213.698
+   ],
+   "worldMax": [
+    7.553,
+    -6.527,
+    229.807
+   ]
+  },
+  {
+   "element": "buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 9797,
+   "support": 0.4685,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "shiftMm": [
+    -765,
+    670
+   ],
+   "supportShifted": 0.7358,
+   "shiftWorldMm": [
+    -765,
+    0,
+    670
+   ],
+   "worldMin": [
+    -14.422,
+    -14.422,
+    113.21
+   ],
+   "worldMax": [
+    14.422,
+    14.422,
+    262.348
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_mid_s:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 6371,
+   "support": 0.7987,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "worldMin": [
+    -0.285,
+    -7.653,
+    213.855
+   ],
+   "worldMax": [
+    0.285,
+    -6.307,
+    229.65
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_corner_se:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 235,
+   "support": 0.0,
+   "measuredAxes": [
+    [
+     -0.999685,
+     -0.0,
+     -0.025095
+    ]
+   ],
+   "shiftMm": [
+    -3994,
+    -96
+   ],
+   "supportShifted": 0.9404,
+   "shiftWorldMm": [
+    -3994,
+    0,
+    -96
+   ],
+   "worldMin": [
+    6.16,
+    -7.81,
+    213.847
+   ],
+   "worldMax": [
+    7.81,
+    -6.16,
+    229.658
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "boxPx": [
+    391,
+    177,
+    460,
+    241
+   ],
+   "areaPx": 1550,
+   "worldMin": [
+    4.939,
+    -7.186,
+    217.914
+   ],
+   "worldMax": [
+    6.589,
+    -7.186,
+    219.445
+   ]
+  }
+ ],
+ "overlay": "rounds/19/overlays/fig9b-t3450-0230.webp"
+}

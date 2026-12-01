@@ -1,0 +1,10 @@
+{
+ "n": 15,
+ "modelVersion": 12,
+ "cameraVersions": {},
+ "at": "2026-11-25T07:49:39Z",
+ "scores": [],
+ "status": "failed",
+ "error": "InspectError: shot m13-all: a perspective shot covers its whole picture (crop it at intake)",
+ "durationS": 0.01
+}

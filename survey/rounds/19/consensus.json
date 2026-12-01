@@ -1,0 +1,1401 @@
+{
+ "shifts": [
+  {
+   "element": "buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -1451,
+    -110,
+    10
+   ],
+   "consensus": "two_sources",
+   "seenBy": [
+    "fig1",
+    "fig2",
+    "fig9a"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     0.0022,
+     0.9998,
+     0.0206
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9a",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t0690-0690",
+    "fig1-t0690-0920",
+    "fig1-t0920-0690",
+    "fig1-t0920-0920",
+    "fig1-t1150-0690",
+    "fig1-t1150-0920",
+    "fig2-t0690-0460",
+    "fig2-t0690-0690",
+    "fig2-t0920-0460",
+    "fig2-t0920-0690",
+    "fig2-t1610-0230",
+    "fig9a-t0000-0690",
+    "fig9a-t0230-0690",
+    "fig9a-t0690-0000",
+    "fig9a-t0690-0230",
+    "fig9a-t0690-0690",
+    "fig9a-t0920-0000",
+    "fig9a-t0920-0230",
+    "fig9a-t0920-0690",
+    "fig9a-t1150-0000",
+    "fig9a-t1150-0230",
+    "fig9a-t1150-0690",
+    "fig9a-t1380-0000",
+    "fig9a-t1380-0690",
+    "fig9a-t1610-0230",
+    "fig9a-t1610-0460",
+    "fig9a-t1840-0000",
+    "fig9a-t1840-0230",
+    "fig9a-t1840-0690",
+    "fig9a-t2300-0000",
+    "fig9a-t2300-0690",
+    "fig9a-t2530-0000",
+    "fig9a-t2530-0690",
+    "fig9a-t2760-0000",
+    "fig9a-t2990-0000",
+    "m13-second"
+   ],
+   "agreeing": 37,
+   "measured": 87,
+   "residualMm": 589
+  },
+  {
+   "element": "buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    1283,
+    -581,
+    -3
+   ],
+   "consensus": "two_sources",
+   "seenBy": [
+    "fig1",
+    "fig2",
+    "fig7"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     -0.0278,
+     -0.9819,
+     -0.1873
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig7",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t1840-0690",
+    "fig1-t2070-0460",
+    "fig1-t2070-0690",
+    "fig1-t2300-0460",
+    "fig1-t2530-0230",
+    "fig1-t2530-0460",
+    "fig2-t1840-0230",
+    "fig2-t1840-0460",
+    "fig7-all",
+    "fig7-t0000-1840",
+    "fig7-t0230-0920",
+    "fig7-t1610-1150",
+    "fig7-t2070-0920",
+    "m13-all",
+    "m13-first-band"
+   ],
+   "agreeing": 16,
+   "measured": 71,
+   "residualMm": 330
+  },
+  {
+   "element": "buildingelementproxy:second_band_w:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    996,
+    -3295,
+    -3136
+   ],
+   "consensus": "two_sources",
+   "seenBy": [
+    "fig1",
+    "fig2"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     -0.0836,
+     -0.9807,
+     -0.1765
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t1610-0690",
+    "fig2-all",
+    "fig2-t1610-0230",
+    "fig2-t1610-0460",
+    "m13-all",
+    "m13-first-band",
+    "m13-second"
+   ],
+   "agreeing": 8,
+   "measured": 10,
+   "residualMm": 3
+  },
+  {
+   "element": "column:capital:column:pedestal_r:member:arch_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    503,
+    0,
+    5708
+   ],
+   "consensus": "two_sources",
+   "seenBy": [
+    "fig1",
+    "fig2"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     -0.0,
+     -1.0,
+     -0.0
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t2530-0920",
+    "fig1-t2530-1150",
+    "fig1-t2760-0920",
+    "fig1-t2760-1150",
+    "fig2-all",
+    "fig2-t2530-0690",
+    "fig2-t2530-0920"
+   ],
+   "agreeing": 8,
+   "measured": 8,
+   "residualMm": 376
+  },
+  {
+   "element": "buildingelementproxy:first_band_w:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    2919,
+    0,
+    -1479
+   ],
+   "consensus": "two_sources",
+   "seenBy": [
+    "fig2",
+    "fig7"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     -0.0,
+     -1.0,
+     -0.0
+    ]
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ],
+   "shots": [
+    "fig2-all",
+    "fig2-t2070-0230",
+    "fig2-t2300-0230",
+    "fig7-all"
+   ],
+   "agreeing": 4,
+   "measured": 18,
+   "residualMm": 120
+  },
+  {
+   "element": "buildingelementproxy:corbel_s_r:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -16,
+    1106,
+    2171
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.0897,
+     0.9914,
+     -0.0952
+    ],
+    [
+     -0.2287,
+     -0.1135,
+     -0.9669
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9b",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t0000-0690",
+    "fig1-t0000-0920",
+    "fig1-t0230-0690",
+    "fig1-t0230-0920",
+    "fig2-all",
+    "fig2-t0000-0460",
+    "fig2-t0000-0690",
+    "fig2-t0230-0460",
+    "fig2-t0230-0690",
+    "fig9b-t1840-0230",
+    "fig9b-t1840-0460",
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 14,
+   "measured": 23,
+   "residualMm": 87
+  },
+  {
+   "element": "buildingelementproxy:corbel_e_l:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    8088,
+    -2735,
+    21966
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.0093,
+     0.9828,
+     0.1842
+    ],
+    [
+     -0.3682,
+     0.1679,
+     -0.9145
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t0000-0690",
+    "fig1-t0000-0920",
+    "fig1-t0230-0690",
+    "fig1-t0230-0920",
+    "fig2-all",
+    "fig2-t0000-0460",
+    "fig2-t0000-0690",
+    "fig2-t0230-0460",
+    "fig2-t0230-0690",
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 12,
+   "measured": 20,
+   "residualMm": 21
+  },
+  {
+   "element": "buildingelementproxy:post_3:buildingelementproxy:campanile:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -995,
+    0,
+    -36537
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.0013,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "sources": [
+    "fig2",
+    "fig9b"
+   ],
+   "shots": [
+    "fig2-all",
+    "fig2-t0000-0460",
+    "fig2-t0000-0690",
+    "fig2-t0230-0460",
+    "fig2-t0230-0690",
+    "fig9b-all",
+    "fig9b-t0690-0230",
+    "fig9b-t0690-0460",
+    "fig9b-t0920-0230",
+    "fig9b-t0920-0460",
+    "fig9b-t1150-0230",
+    "fig9b-t1150-0460"
+   ],
+   "agreeing": 12,
+   "measured": 17,
+   "residualMm": 297
+  },
+  {
+   "element": "buildingelementproxy:corbel_w_l:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -4360,
+    19787,
+    16239
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.2771,
+     -0.7283,
+     0.6267
+    ],
+    [
+     -0.2365,
+     0.6839,
+     0.6902
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9b",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t0000-0690",
+    "fig1-t0000-0920",
+    "fig1-t0230-0690",
+    "fig1-t0230-0920",
+    "fig2-t0000-0690",
+    "fig2-t0230-0690",
+    "fig9b-all",
+    "fig9b-t1380-0000",
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 11,
+   "measured": 16,
+   "residualMm": 541
+  },
+  {
+   "element": "buildingelementproxy:post_2:buildingelementproxy:campanile:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    1717,
+    0,
+    129984
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.0053,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t0000-0690",
+    "fig1-t0000-0920",
+    "fig1-t0230-0690",
+    "fig1-t0230-0920",
+    "fig2-all",
+    "fig2-t0000-0460",
+    "fig2-t0000-0690",
+    "fig2-t0230-0460",
+    "fig2-t0230-0690"
+   ],
+   "agreeing": 10,
+   "measured": 14,
+   "residualMm": 0
+  },
+  {
+   "element": "buildingelementproxy:second_band_e:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    1517,
+    -5113,
+    -4878
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     0.2174,
+     -0.889,
+     -0.403
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t1380-0690",
+    "fig1-t1610-0690",
+    "fig1-t1610-0920",
+    "fig2-all",
+    "fig2-t1610-0690",
+    "m13-all",
+    "m13-first-band",
+    "m13-second",
+    "m13-shaft"
+   ],
+   "agreeing": 10,
+   "measured": 12,
+   "residualMm": 235
+  },
+  {
+   "element": "buildingelementproxy:corbel_s_l:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    19,
+    10779,
+    4430
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     -0.2874,
+     -0.4559,
+     0.8424
+    ],
+    [
+     -0.0942,
+     0.8887,
+     0.4488
+    ]
+   ],
+   "sources": [
+    "fig1",
+    "fig9b",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig1-all",
+    "fig1-t0000-0690",
+    "fig1-t0000-0920",
+    "fig1-t0230-0690",
+    "fig1-t0230-0920",
+    "fig9b-t1840-0000",
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 8,
+   "measured": 17,
+   "residualMm": 3
+  },
+  {
+   "element": "buildingelementproxy:first_band_e:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -2773,
+    33327,
+    -1280
+   ],
+   "consensus": "single_source",
+   "seenBy": [],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     0.0249,
+     -0.9997,
+     0.0055
+    ]
+   ],
+   "sources": [
+    "fig2",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig2-all",
+    "fig2-t2070-0690",
+    "fig2-t2070-0920",
+    "fig2-t2300-0690",
+    "fig2-t2300-0920",
+    "m13-all",
+    "m13-face-lattice"
+   ],
+   "agreeing": 7,
+   "measured": 13,
+   "residualMm": 63
+  },
+  {
+   "element": "buildingelementproxy:bow_d:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    357,
+    -445,
+    -248
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "fig7"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     0.5026,
+     0.3352,
+     0.7969
+    ]
+   ],
+   "sources": [
+    "fig7",
+    "m13-photo"
+   ],
+   "shots": [
+    "fig7-all",
+    "fig7-t0000-1150",
+    "fig7-t0230-1150",
+    "m13-all",
+    "m13-first-band"
+   ],
+   "agreeing": 5,
+   "measured": 5,
+   "residualMm": 69
+  },
+  {
+   "element": "column:capital:column:pedestal_l:member:arch_e:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -1813,
+    0,
+    5972
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "fig2"
+   ],
+   "seenAxes": 2,
+   "unknownAxes": [
+    [
+     -0.0,
+     -1.0,
+     -0.0
+    ]
+   ],
+   "sources": [
+    "fig2"
+   ],
+   "shots": [
+    "fig2-all",
+    "fig2-t2530-0920",
+    "fig2-t2530-1150"
+   ],
+   "agreeing": 3,
+   "measured": 3,
+   "residualMm": 0
+  },
+  {
+   "element": "buildingelementproxy:corbel_e_r:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -1711,
+    2024,
+    -2671
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     0.5379,
+     0.8011,
+     0.2624
+    ],
+    [
+     -0.7098,
+     0.2624,
+     0.6536
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  },
+  {
+   "element": "buildingelementproxy:corbel_n_r:buildingelementproxy:third_floor:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "displacementMm": [
+    -1616,
+    2114,
+    -2735
+   ],
+   "consensus": "single_source",
+   "seenBy": [
+    "m13-photo"
+   ],
+   "seenAxes": 1,
+   "unknownAxes": [
+    [
+     0.5539,
+     0.7845,
+     0.2789
+    ],
+    [
+     -0.7168,
+     0.2789,
+     0.6391
+    ]
+   ],
+   "sources": [
+    "m13-photo"
+   ],
+   "shots": [
+    "m13-all",
+    "m13-shaft"
+   ],
+   "agreeing": 2,
+   "measured": 2,
+   "residualMm": 0
+  }
+ ],
+ "extra": [
+  {
+   "element": "buildingelementproxy:bow_b:buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "element": "buildingelementproxy:bow_corner_se:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "sources": [
+    "fig9a",
+    "fig9b"
+   ]
+  },
+  {
+   "element": "buildingelementproxy:first_band_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "element": "buildingelementproxy:pier_sw:buildingelementproxy:tower:storey:ground",
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "element": "buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "sources": [
+    "fig2",
+    "fig9a"
+   ]
+  }
+ ],
+ "missingCells": [
+  {
+   "cellMin": [
+    -62,
+    -60,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -60,
+    -60,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -46,
+    -58,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -46,
+    -58,
+    2
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -44,
+    -58,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -44,
+    -58,
+    2
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -42,
+    -58,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -42,
+    -58,
+    2
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -40,
+    -58,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -40,
+    -58,
+    2
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -38,
+    -38,
+    40
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -28,
+    -44,
+    28
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -24,
+    -42,
+    34
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -24,
+    -42,
+    36
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -24,
+    -40,
+    34
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -24,
+    -40,
+    36
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -24,
+    -40,
+    38
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -22,
+    -42,
+    36
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -22,
+    -42,
+    38
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -22,
+    -40,
+    34
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -22,
+    -40,
+    36
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -22,
+    -40,
+    38
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -20,
+    -42,
+    36
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -20,
+    -42,
+    38
+   ],
+   "sources": [
+    "fig2",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -18,
+    -20,
+    102
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -18,
+    -20,
+    104
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -16,
+    -20,
+    102
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -16,
+    -20,
+    104
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    -6,
+    -8,
+    216
+   ],
+   "sources": [
+    "fig9a",
+    "fig9b"
+   ]
+  },
+  {
+   "cellMin": [
+    -6,
+    -8,
+    218
+   ],
+   "sources": [
+    "fig9a",
+    "fig9b"
+   ]
+  },
+  {
+   "cellMin": [
+    -4,
+    -38,
+    42
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -4,
+    -8,
+    218
+   ],
+   "sources": [
+    "fig1",
+    "fig9a"
+   ]
+  },
+  {
+   "cellMin": [
+    -4,
+    -8,
+    220
+   ],
+   "sources": [
+    "fig1",
+    "fig9a"
+   ]
+  },
+  {
+   "cellMin": [
+    -4,
+    -8,
+    226
+   ],
+   "sources": [
+    "fig1",
+    "fig9b"
+   ]
+  },
+  {
+   "cellMin": [
+    -4,
+    -8,
+    228
+   ],
+   "sources": [
+    "fig1",
+    "fig9b"
+   ]
+  },
+  {
+   "cellMin": [
+    -4,
+    -8,
+    234
+   ],
+   "sources": [
+    "fig1",
+    "fig9b"
+   ]
+  },
+  {
+   "cellMin": [
+    -2,
+    -38,
+    42
+   ],
+   "sources": [
+    "fig1",
+    "fig7"
+   ]
+  },
+  {
+   "cellMin": [
+    -2,
+    -12,
+    146
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9a"
+   ]
+  },
+  {
+   "cellMin": [
+    -2,
+    -12,
+    148
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9a"
+   ]
+  },
+  {
+   "cellMin": [
+    0,
+    -12,
+    146
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9a"
+   ]
+  },
+  {
+   "cellMin": [
+    0,
+    -12,
+    148
+   ],
+   "sources": [
+    "fig1",
+    "fig2",
+    "fig9a"
+   ]
+  },
+  {
+   "cellMin": [
+    4,
+    -4,
+    282
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    4,
+    -4,
+    284
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    4,
+    -4,
+    286
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    18,
+    -40,
+    36
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    18,
+    -40,
+    38
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    18,
+    -40,
+    40
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    20,
+    -40,
+    36
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    20,
+    -40,
+    38
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    20,
+    -40,
+    40
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    36,
+    -56,
+    4
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    36,
+    -56,
+    6
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    38,
+    -56,
+    4
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    38,
+    -56,
+    6
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    42,
+    -58,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    42,
+    -58,
+    2
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    44,
+    -58,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    44,
+    -58,
+    2
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  },
+  {
+   "cellMin": [
+    58,
+    -60,
+    0
+   ],
+   "sources": [
+    "fig1",
+    "fig2"
+   ]
+  }
+ ]
+}

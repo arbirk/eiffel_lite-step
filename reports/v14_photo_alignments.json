@@ -1,0 +1,38 @@
+[
+ {
+  "file": "03_second_floor_shaft_upward.jpg",
+  "out": "step14_photo_align_03_2nd_floor.png",
+  "fov_v_deg": 18.77,
+  "eye": [
+   -6.25,
+   -165.78,
+   120.56
+  ],
+  "rmse_px": 40.25,
+  "coverage_px_pct": 38.8
+ },
+ {
+  "file": "05_third_floor_gallery_corbels.jpg",
+  "out": "step14_photo_align_05_3rd_floor.png",
+  "fov_v_deg": 5.69,
+  "eye": [
+   6.55,
+   -284.1,
+   287.77
+  ],
+  "rmse_px": 35.84,
+  "coverage_px_pct": 25.8
+ },
+ {
+  "file": "06_campanile_lantern_cupola_mast.jpg",
+  "out": "step14_photo_align_06_summit.png",
+  "fov_v_deg": 19.06,
+  "eye": [
+   33.21,
+   -130.89,
+   231.7
+  ],
+  "rmse_px": 125.33,
+  "coverage_px_pct": 32.1
+ }
+]

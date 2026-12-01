@@ -1,0 +1,36 @@
+{
+ "shot": "fig9b-t2530-0690",
+ "source": "fig9b-t2530-0690",
+ "cameraVersion": 1,
+ "precision": 0.0,
+ "recall": 0.0,
+ "f1": 0.0,
+ "modelPx": 370,
+ "inkPx": 0,
+ "groups": [
+  {
+   "element": "buildingelementproxy:bow_corner_se:buildingelementproxy:shaft:buildingelementproxy:tower:storey:ground",
+   "pixels": 370,
+   "support": 0.0,
+   "measuredAxes": [
+    [
+     -0.99965,
+     -0.0,
+     -0.02644
+    ]
+   ],
+   "worldMin": [
+    5.494,
+    -7.01,
+    229.617
+   ],
+   "worldMax": [
+    7.01,
+    -5.494,
+    243.737
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig9b-t2530-0690.webp"
+}

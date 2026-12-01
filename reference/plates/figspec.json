@@ -1,0 +1,169 @@
+{
+ "fig1": {
+  "file": "figs/p17_f0.png",
+  "title": "PL. I elevation with the floors (thesis Fig. 1)",
+  "direction": [
+   0,
+   1,
+   0
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "box_min": [
+   -65,
+   -65,
+   -1
+  ],
+  "box_max": [
+   65,
+   65,
+   305
+  ],
+  "init": [
+   9.2,
+   1.0,
+   994,
+   2852
+  ],
+  "scale_range": 0.08,
+  "shift_px": 60,
+  "ink_close_m": 0.6
+ },
+ "fig7": {
+  "file": "figs/p22_f0.png",
+  "title": "PL. III panels 1-9, 1st floor girder and arch, 1:200 (thesis Fig. 7)",
+  "direction": [
+   0,
+   1,
+   0
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "box_min": [
+   -60,
+   -65,
+   -1
+  ],
+  "box_max": [
+   1,
+   65,
+   72
+  ],
+  "init": [
+   43.0,
+   0.91,
+   2344,
+   2789
+  ],
+  "scale_range": 0.1,
+  "shift_px": 90,
+  "min_stroke_px": 60,
+  "exclude_px": [
+   [
+    1100,
+    2250,
+    1850,
+    2939
+   ],
+   [
+    2120,
+    1250,
+    2352,
+    2939
+   ],
+   [
+    0,
+    600,
+    800,
+    1350
+   ]
+  ],
+  "ink_close_m": 0.25
+ },
+ "fig9a": {
+  "file": "figs/p24_f0.png",
+  "crop": [
+   0,
+   300,
+   1010,
+   3727
+  ],
+  "title": "PL. VII Fig. 3, panels 15-22, 1:200 (thesis Fig. 9)",
+  "direction": [
+   0,
+   1,
+   0
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "box_min": [
+   -16,
+   -16,
+   145
+  ],
+  "box_max": [
+   16,
+   16,
+   223
+  ],
+  "init": [
+   42.46,
+   0.9,
+   549,
+   9570
+  ],
+  "scale_range": 0.1,
+  "shift_px": 80,
+  "min_stroke_px": 60,
+  "ink_close_m": 0.25
+ },
+ "fig9b": {
+  "file": "figs/p24_f0.png",
+  "crop": [
+   1010,
+   0,
+   1844,
+   3727
+  ],
+  "title": "PL. VII Fig. 4, panels 23-29, 3rd floor and campanile, 1:200 (thesis Fig. 9)",
+  "direction": [
+   0,
+   1,
+   0
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "box_min": [
+   -12,
+   -12,
+   222
+  ],
+  "box_max": [
+   12,
+   12,
+   305
+  ],
+  "init": [
+   41.81,
+   0.906,
+   379.3,
+   12814.4
+  ],
+  "scale_range": 0.0005,
+  "shift_px": 80,
+  "min_stroke_px": 60,
+  "ink_close_m": 0.25
+ }
+}

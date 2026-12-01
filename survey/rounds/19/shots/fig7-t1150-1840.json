@@ -1,0 +1,41 @@
+{
+ "shot": "fig7-t1150-1840",
+ "source": "fig7-t1150-1840",
+ "cameraVersion": 1,
+ "precision": 0.9528,
+ "recall": 0.9373,
+ "f1": 0.945,
+ "modelPx": 39413,
+ "inkPx": 45095,
+ "groups": [
+  {
+   "element": "member:arch_s:buildingelementproxy:floors:buildingelementproxy:tower:storey:ground",
+   "pixels": 39407,
+   "support": 0.9417,
+   "measuredAxes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   ],
+   "worldMin": [
+    -40.338,
+    -57.355,
+    1.92
+   ],
+   "worldMax": [
+    37.196,
+    -37.402,
+    41.17
+   ]
+  }
+ ],
+ "missing": [],
+ "overlay": "rounds/19/overlays/fig7-t1150-1840.webp"
+}

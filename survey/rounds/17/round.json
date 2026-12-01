@@ -1,0 +1,22 @@
+{
+ "n": 17,
+ "modelVersion": 12,
+ "cameraVersions": {
+  "m13-photo": 1
+ },
+ "at": "2026-11-25T07:50:06Z",
+ "scores": [
+  {
+   "source": "m13-photo",
+   "placement": 0.9995,
+   "coverage": 0.9676,
+   "openFindings": 0,
+   "unverified": 1.0
+  }
+ ],
+ "modelSha256": "49efd41caf51752019ddf78bc150b616fe759a0b1b92babe54d74730970b63d4",
+ "status": "done",
+ "shotCount": 7,
+ "durationS": 23.88,
+ "inkWeightedF1": 0.9832
+}

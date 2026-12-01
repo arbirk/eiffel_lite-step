@@ -33,10 +33,10 @@ def main():
     sky = (b > 140) & (b > r + 35) & (b > g + 5)
     dt_sky = cv2.distanceTransform((~sky).astype(np.uint8), cv2.DIST_L2, 3)
 
-    out = {}
+    out = json.loads((ROOT / "reference" / "diagnostics" / "v13_m13_open_score.json").read_text(encoding="utf-8"))
     cache_dir = ROOT / ".scene_cache"
     cache_dir.mkdir(exist_ok=True)
-    for v in ("v12", "v13", "v14"):
+    for v in ("v12", "v14"):
         scene = Scene.from_ifc(ROOT / "models" / f"{v}.ifc", cache_dir=cache_dir)
         hit = Drone(scene).render(cam).hit
         open_ = ~hit

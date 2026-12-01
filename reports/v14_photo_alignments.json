@@ -4,35 +4,35 @@
   "out": "step14_photo_align_03_2nd_floor.png",
   "fov_v_deg": 18.77,
   "eye": [
-   -6.25,
-   -165.78,
-   120.56
+   -7.27,
+   -165.67,
+   119.84
   ],
-  "rmse_px": 40.25,
-  "coverage_px_pct": 38.8
+  "rmse_px": 40.29,
+  "coverage_px_pct": 38.9
  },
  {
   "file": "05_third_floor_gallery_corbels.jpg",
   "out": "step14_photo_align_05_3rd_floor.png",
-  "fov_v_deg": 5.69,
+  "fov_v_deg": 5.78,
   "eye": [
-   6.55,
-   -284.1,
-   287.77
+   11.67,
+   -279.48,
+   287.15
   ],
-  "rmse_px": 35.84,
-  "coverage_px_pct": 25.8
+  "rmse_px": 35.89,
+  "coverage_px_pct": 26.4
  },
  {
   "file": "06_campanile_lantern_cupola_mast.jpg",
   "out": "step14_photo_align_06_summit.png",
-  "fov_v_deg": 19.06,
+  "fov_v_deg": 11.12,
   "eye": [
-   33.21,
-   -130.89,
-   231.7
+   81.98,
+   -256.35,
+   223.74
   ],
-  "rmse_px": 125.33,
-  "coverage_px_pct": 32.1
+  "rmse_px": 78.1,
+  "coverage_px_pct": 28.7
  }
 ]

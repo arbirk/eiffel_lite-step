@@ -137,13 +137,14 @@ PHOTOS = [
         "file": "06_campanile_lantern_cupola_mast.jpg",
         "out": "step14_photo_align_06_summit.png",
         "label": "Oblique 3rd Floor, Panel 29, Campanile & Summit",
-        "az_seed": 42.0,
+        "az_seed": 28.0,
+        "fov_min": 4.0,
+        "fov_max": 18.0,
         "world": [
             [5.25579, -5.25579, 262.24],   # near SE L28
             [-5.25579, -5.25579, 262.24],  # left SW L28
-            [5.25579, 5.25579, 262.24],    # right NE L28
-            [5.000, -5.000, 271.37],       # near SE shaft under girder3
-            [-5.000, -5.000, 271.37],      # left SW shaft under girder3
+            [5.000, -5.000, 271.37],       # near SE shaft top under girder3
+            [-5.000, -5.000, 271.37],      # left SW shaft top under girder3
             [9.325, -9.325, 271.37],       # near SE girder3 bottom
             [-9.325, -9.325, 271.37],      # left SW girder3 bottom
             [9.325, 9.325, 271.37],        # right NE girder3 bottom
@@ -153,11 +154,11 @@ PHOTOS = [
             [0.0, 0.0, 285.5],             # dome apex / lantern base
         ],
         "px": [
-            [1018, 2075], [532, 2088], [1298, 2248],
-            [1142, 1656], [472, 1662],
-            [1360, 1460], [235, 1492], [1472, 1812],
-            [1124, 1218], [352, 1348], [1338, 1368],
-            [905, 1020],
+            [1015, 1935], [495, 1955],
+            [1075, 1525], [455, 1545],
+            [1124, 1345], [255, 1485], [1365, 1470],
+            [1124, 1218], [285, 1350], [1355, 1340],
+            [880, 995],
         ],
     },
 ]
@@ -176,7 +177,12 @@ def main():
         p_path = ROOT / "reference" / "step14_upper_photos" / item["file"]
         bgr = cv2.imread(str(p_path))
         h, w = bgr.shape[:2]
-        cam, rmse = solve_telephoto_pnp(item["world"], item["px"], w, h, az_seed=item.get("az_seed", 0.0))
+        cam, rmse = solve_telephoto_pnp(
+            item["world"], item["px"], w, h,
+            az_seed=item.get("az_seed", 0.0),
+            fov_min=item.get("fov_min", 2.5),
+            fov_max=item.get("fov_max", 22.0),
+        )
         rgb_model, hit = caster.render(cam)
         bgr_model = cv2.cvtColor(rgb_model, cv2.COLOR_RGB2BGR)
 
